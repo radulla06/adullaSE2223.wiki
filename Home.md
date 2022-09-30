@@ -1,1 +1,1 @@
-Welcome to the adullaSE2223 wiki!
+Welcome to the repository.
